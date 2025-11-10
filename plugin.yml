@@ -1,0 +1,28 @@
+name: RegionSuite
+main: net.src_dev.pack.regionsuite.RegionSuite
+version: S_Ryan
+
+depend: [WorldGuard]
+softdepend: [WGRegionEvents]
+
+commands:
+    regionsuite:
+        description: Base for all RegionSuite commands.
+        usage: /regionsuite <command>
+        aliases: [regsuite]
+    regionlogout:
+        description: Base for all RegionLogout commands.
+        usage: /regionlogout <command>
+        aliases: [reglogout]
+    regionplayers:
+        description: Base for all RegionPlayers commands.
+        usage: /regionplayers <command>
+        aliases: [regplayers]
+    regionportals:
+        description: Base for all RegionPortals commands.
+        usage: /regionportals <command>
+        aliases: [regportals]
+    regioncommands:
+        description: Base for all RegionCommands commands.
+        usage: /regioncommands <command>
+        aliases: [regcommands]

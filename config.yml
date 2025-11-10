@@ -1,0 +1,110 @@
+strings:
+  cannotBeRunFromConsole: '&6[RegionSuite] &cThat command cannot be run from console.'
+  commandNonExistant: '&cThat command does not exist.'
+  help:
+  - '&6[RegionSuite] &7Commands:'
+  - '&cUsage: /regsuite <command>'
+  - '&chelp  &7View a list of all RegionSuite commands.'
+  - '&creload  &7Reload the plugin.'
+  - '&csettp  &7Set a teleport at current position.'
+  - '&cdeltp  &7Delete an existing teleport.'
+  - '&cremregion <world> <region>  &7Remove a region from the config.'
+  info:
+  - '&6[RegionSuite] &7Version %version'
+  - '&6[RegionSuite] &7By S_Ryan.'
+  - '&6[RegionSuite] &7Enabled features: %enabledPlugins'
+  invalidArguments: '&6[RegionSuite] &cInvalid arguments.'
+  noPermission: '&cYou do not have permission for that command!'
+  reloaded: '&6[RegionSuite] &7Successfully reloaded.'
+  teleportDeleted: '&6[RegionSuite] &7Teleport deleted.'
+  teleportNonExistant: '&6[RegionSuite] &cThat teleport does not exist.'
+  teleportSet: '&6[RegionSuite] &7Teleport set.'
+teleports: []
+RegionLogout:
+  enabled: true
+  strings:
+    commandNonExistant: '&cThat command does not exist.'
+    help:
+    - '&6[RegionLogout] &7Commands:'
+    - '&cUsage: /reglogout <command>'
+    - '&chelp  &7View a list of all RegionLogout commands.'
+    - '&creload  &7Reload the feature.'
+    - '&csetregion <world> <region> <teleport>  &7Set a region in the config.'
+    - '&cremregion <world> <region>  &7Remove a region from the config.'
+    info: '&6[RegionLogout] &7Part of &6RegionSuite &7(&c/regsuite&7).'
+    invalidArguments: '&6[RegionLogout] &cInvalid arguments.'
+    noPermission: '&cYou do not have permission for that command!'
+    regionNotInConfig: '&6[RegionLogout] &cThat region is not in the config.'
+    regionRemoved: '&6[RegionLogout] &7Region removed from config.'
+    regionSet: '&6[RegionLogout] &7Region set in the config.'
+    reloaded: '&6[RegionLogout] &7Successfully reloaded.'
+    teleportNonExistant: '&6[RegionSuite] &cThat teleport does not exist.'
+    worldNonExistant: '&6[RegionLogout] &cThat world does not exist.'
+  worlds: []
+RegionPlayers:
+  enabled: true
+  strings:
+    cannotBeRunFromConsole: '&6[RegionPlayers] &cThat command cannot be run from console.'
+    commandNonExistant: '&cThat command does not exist.'
+    commandRun: '&6[RegionPlayers] &7Command was run for each player.'
+    help:
+    - '&6[RegionPlayers] &7Commands:'
+    - '&cUsage: /regplayers <command>'
+    - '&chelp  &7View a list of all RegionPlayers commands.'
+    - '&creload  &7Reload the feature.'
+    - '&ctpall <world> <region> <teleport>  &7Teleport all players from a region.'
+    - '&ctpallhere <world> <region>  &7Teleport all players from a region to yourself.'
+    - '&cruncmd <world> <region> <cmd>  &7Run console command on each player (%player).'
+    info: '&6[RegionPlayers] &7Part of &6RegionSuite &7(&c/regsuite&7).'
+    invalidArguments: '&6[RegionPlayers] &cInvalid arguments.'
+    noPermission: '&cYou do not have permission for that command!'
+    regionEmpty: '&6[RegionPlayers] &cThat region contains no players.'
+    regionNonExistant: '&6[RegionPlayers] &cThat region does not exist.'
+    reloaded: '&6[RegionPlayers] &7Successfully reloaded.'
+    playersTeleported: '&6[RegionPlayers] &7Players teleported.'
+    teleportNonExistant: '&6[RegionSuite] &cThat teleport does not exist.'
+    worldNonExistant: '&6[RegionPlayers] &cThat world does not exist.'
+  worlds: []
+RegionPortals:
+  enabled: true
+  strings:
+    commandNonExistant: '&cThat command does not exist.'
+    help:
+    - '&6[RegionPortals] &7Commands:'
+    - '&cUsage: /regportals <command>'
+    - '&chelp  &7View a list of all RegionPortals commands.'
+    - '&creload  &7Reload the feature.'
+    - '&csetregion <world> <region> <teleport>  &7Set a region in the config.'
+    - '&cremregion <world> <region>  &7Remove a region from the config.'
+    info: '&6[RegionPortals] &7Part of &6RegionSuite &7(&c/regsuite&7).'
+    invalidArguments: '&6[RegionPortals] &cInvalid arguments.'
+    noPermission: '&cYou do not have permission for that command!'
+    regionNotInConfig: '&6[RegionPortals] &cThat region is not in the config.'
+    regionRemoved: '&6[RegionPortals] &7Region removed from config.'
+    regionSet: '&6[RegionPortals] &7Region set in the config.'
+    reloaded: '&6[RegionPortals] &7Successfully reloaded.'
+    teleportNonExistant: '&6[RegionSuite] &cThat teleport does not exist.'
+    worldNonExistant: '&6[RegionPortals] &cThat world does not exist.'
+  worlds: []
+RegionCommands:
+  enabled: true
+  strings:
+    commandListNonExistant: '&6[RegionCommands] &cThat command list does not exist.'
+    commandNonExistant: '&cThat command does not exist.'
+    help:
+    - '&6[RegionCommands] &7Commands:'
+    - '&cUsage: /regcommands <command>'
+    - '&chelp  &7View a list of all RegionCommands commands.'
+    - '&creload  &7Reload the feature.'
+    - '&csetregion <world> <region> <commandlist>  &7Set a region in the config.'
+    - '&cremregion <world> <region>  &7Remove a region from the config.'
+    info: '&6[RegionCommands] &7Part of &6RegionSuite &7(&c/regsuite&7).'
+    invalidArguments: '&6[RegionCommands] &cInvalid arguments.'
+    noPermission: '&cYou do not have permission for that command!'
+    regionNotInConfig: '&6[RegionCommands] &cThat region is not in the config.'
+    regionRemoved: '&6[RegionCommands] &7Region removed from config.'
+    regionSet: '&6[RegionCommands] &7Region set in the config.'
+    reloaded: '&6[RegionCommands] &7Successfully reloaded.'
+    worldNonExistant: '&6[RegionCommands] &cThat world does not exist.'
+  worlds: []
+  commandLists: []
